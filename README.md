@@ -5,7 +5,7 @@
 🌐 Interned at Uptoskills <br>
 🏅 100 Days LeetCode Badge 2026 | Paper published at IEEE International Conference 2025 <br>
 📚 Certified in Python, Java, AI, AWS, ML
-🧠 Strong in Problem Solving, Teamwork, and Communication  
+🧠 Strong in Problem Solving, Teamwork, and Communication   
 
 
 ## 🌐 Socials:

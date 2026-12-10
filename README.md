@@ -1,10 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="sat1828's GitHub profile" src="dark_mode (1).svg" />
-</picture>
 
-<img alt="sat1828's GitHub profile" src="dark_mode.svg" width="100%" />
 
 # 👋 Hi, I'm Satyajit Parida
 

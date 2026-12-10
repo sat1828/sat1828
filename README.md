@@ -4,6 +4,8 @@
   <img alt="sat1828's GitHub profile" src="dark_mode (1).svg" />
 </picture>
 
+<img alt="sat1828's GitHub profile" src="dark_mode.svg" width="100%" />
+
 # 👋 Hi, I'm Satyajit Parida
 
 🎓 B.Tech CSE | AI & Data Science Enthusiast<br>
@@ -22,4 +24,3 @@
 # 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=sat1828&theme=rose&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sat1828&theme=rose&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
